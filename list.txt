@@ -5,3 +5,5 @@ bier
 mehl
 weizenbier
 schokolade
+birnen
+nüsse
